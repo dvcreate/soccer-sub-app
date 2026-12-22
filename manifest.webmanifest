@@ -1,0 +1,19 @@
+{
+  "name": "Soccer Sub App",
+  "short_name": "Soccer Sub App",
+  "description": "Fast, offline-ready substitution manager and playing time tracker for rec soccer leagues.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
